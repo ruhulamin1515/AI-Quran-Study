@@ -1,0 +1,6 @@
+{
+  "name": "Quran & Tafsir Study",
+  "description": "Personal digital Quran and Tafsir study workspace for Fazil students with interactive Arabic word analysis, Sarf, Nahw, I'rab, Bengali Tafsir, and Fazil exam prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
